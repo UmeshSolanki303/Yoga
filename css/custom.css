@@ -1,0 +1,25 @@
+
+.testimonial-img-outer {
+    position: relative;
+    margin: 0px 10px;
+    min-height: 382px;
+    min-width: 220px;
+  }
+  .testimonial-img {
+    width: 100%;
+    height: 382px;
+    object-fit: cover;
+  }
+.form-control-tel input{
+  border: none;
+}
+
+.featured-in .logo-image{
+  flex-direction: row;
+}
+
+@media screen and (max-width: 767px) {
+  .featured-in .logo-image{
+    flex-direction: column;
+  }
+}

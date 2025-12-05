@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Flow - Prenatal Wellness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Serenity Flow</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#classes">Classes</a></li>
+                    <li><a href="#contact" class="cta-button-nav">Book Your Trial</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Begin Your Journey with Peace</h2>
+                <p>Nurturing mind, body, and baby through gentle, tailored yoga and mindfulness.</p>
+                <a href="#contact" class="cta-button-large">Reserve Your Spot</a>
+            </div>
+            </div>
+    </section>
+    
+    <section id="classes" class="classes">
+        <div class="container">
+            <h3>Our Guided Programs</h3>
+            <div class="program-grid">
+                <div class="program-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Trimester-Specific Yoga</h4>
+                    <p>Flows designed safely for every stage of your pregnancy, from week 1 to 40.</p>
+                </div>
+                <div class="program-item">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Nutrition & Meal Plans</h4>
+                    <p>Simple, nourishing meal guidance to support fetal development and maternal energy.</p>
+                </div>
+                <div class="program-item">
+                    <i class="fas fa-hands-holding-child"></i>
+                    <h4>Womb Connection</h4>
+                    <p>Breathwork and guided meditation for bonding and emotional well-being.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-form">
+        <div class="container">
+            <h3>Book Your Free Trial Session</h3>
+            <form action="submit.php" method="POST" class="form-grid">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group full-width">
+                    <label for="phone">Phone Number (Optional)</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group full-width">
+                    <label for="message">Your Current Trimester / Questions</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="cta-button-large form-submit-btn">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Serenity Flow Wellness. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

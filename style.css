@@ -1,0 +1,331 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background: #fff;
+    color: #333;
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    color: #f767a6; /* A soft pink color */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f767a6;
+}
+
+.cta-button-nav {
+    background: #f767a6;
+    color: #fff !important;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: #ffe6f0; /* Light pink background */
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 50%;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.cta-button-large {
+    display: inline-block;
+    background: #f767a6;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.cta-button-large:hover {
+    background: #e65c97;
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 40%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Features Section (What We Offer) --- */
+.features {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.features h3 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.feature-item {
+    flex: 1;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.feature-item i {
+    font-size: 3rem;
+    color: #f767a6;
+    margin-bottom: 15px;
+}
+
+.feature-item h4 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* --- Benefits Section --- */
+.benefits {
+    background: #f0e6ff; /* Light lavender background */
+    padding: 60px 0;
+    text-align: center;
+}
+
+.benefits h3 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.benefits ul {
+    list-style: none;
+    display: inline-block;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.benefits ul li {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.benefits ul li i {
+    color: #8b45f7; /* Purple checkmark */
+    margin-right: 10px;
+}
+
+.secondary {
+    background: #8b45f7; /* Secondary CTA button color */
+}
+
+.secondary:hover {
+    background: #6a34c9;
+}
+
+/* --- Footer --- */
+footer {
+    background: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-links a:hover {
+    color: #f767a6;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content, .hero-image {
+        max-width: 100%;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .feature-grid {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+}
+
+
+/* --- Classes/Programs Section (keeping the original name for compatibility) --- */
+.features {
+    padding: 80px 0;
+    text-align: center;
+    background: var(--light-bg);
+    
+}
+
+.features h3 {
+    font-size: 2.2rem;
+    margin-bottom: 30px; /* Reduced margin to make space for fixed container */
+    color: var(--text-color);
+    
+}
+
+/* Feature Grid Container - MODIFIED FOR 3x3 GRID WITH VERTICAL SCROLL */
+.feature-grid.scrollable-vertical {
+    display: grid; /* Changed from flex to grid */
+    grid-template-columns: repeat(3, 1fr); /* 3 columns of equal width */
+    gap: 20px;
+    
+    /* MANDATORY: Fixed height and vertical overflow */
+    max-height: 450px; /* Set a fixed height for the scroll container */
+    overflow-y: auto; /* Enable vertical scrolling */
+    
+    /* Custom Styling for the Container */
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: var(--white-space); /* Restored background color */
+    /* color: #f767a6; */
+}
+
+/* Optional: Hide scrollbar track on Webkit browsers (Chrome/Safari) */
+.feature-grid.scrollable-vertical::-webkit-scrollbar {
+    width: 8px;
+}
+.feature-grid.scrollable-vertical::-webkit-scrollbar-thumb {
+    background: var(--accent-color);
+    border-radius: 4px;
+}
+.feature-grid.scrollable-vertical::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+/* Individual Feature Item - MODIFIED FOR HOVER EFFECT AND GRID LAYOUT */
+.feature-item {
+    /* Removed flex properties from previous single-column layout */
+    display: block;
+    text-align: left;
+    padding: 20px;
+    background: var(--white-space);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    
+    /* HOVER EFFECT */
+    transition: all 0.2s ease-in-out; 
+    cursor: pointer;
+}
+
+.feature-item:hover {
+    background: #f9f9f9; /* Slight background change on hover */
+    transform: translateY(-5px); /* Changed from translateX to translateY for a lift effect in the grid */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.feature-item i {
+    display: block; /* Ensures icon is on its own line */
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px; /* Added spacing below the icon */
+    padding-top: 5px; 
+}
+
+.feature-item h4 {
+    margin-bottom: 5px;
+    color: var(--primary-color);
+}
+
+.feature-item p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
